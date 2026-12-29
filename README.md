@@ -11,7 +11,7 @@ How has ridership at the Silver Line stations in Loudoun and Fairfax changed sin
 - McLean was the exception, down 10%.
 - Across the full period, Tysons averaged more entries on Saturdays than on weekdays, and Dulles Airport averaged more on Sundays than on weekdays.
 
-![Average daily entries by day type](average_entries_by_day_type.png)
+![Average daily entries by day type](average_daily_entries_by_day_type.png)
 
 ## Forecast
 
