@@ -1,2 +1,60 @@
-# silver-line-ridership
-Analysis and forecast of Metro Silver Line ridership in Loudoun and Fairfax using Python and scikit-learn.
+# Silver Line Ridership Explorer and Forecast
+
+How has ridership at the Silver Line stations in Loudoun and Fairfax changed since the November 2022 extension, and can a machine learning model predict it better than a simple seasonal guess?
+
+![Average weekday entries by station](images/average_weekday_entries_by_station.png)
+
+## Key findings
+
+- From June 2023 to June 2026, average weekday entries grew at 10 of 11 stations.
+- Loudoun Gateway grew fastest (162%, from a small base), followed by Ashburn (149%).
+- McLean was the exception, down 10%.
+- Across the full period, Tysons averaged more entries on Saturdays than on weekdays, and Dulles Airport averaged more on Sundays than on weekdays.
+
+![Average daily entries by day type](images/average_entries_by_day_type.png)
+
+## Forecast
+
+A linear regression model predicts each station's average weekday entries using the same month last year, a time trend, the month and the station. It was trained on data through May 2026 and tested on June to November 2026.
+
+| Method | Mean absolute error (entries per weekday) |
+|---|---|
+| Same month last year | 188 |
+| Linear regression | 104 |
+
+The model cut average error by about 45%. This is a small test (six months), and each prediction uses the actual figure from 12 months earlier.
+
+## Data
+
+Source: [WMATA Ridership Data Portal](https://www.wmata.com/initiatives/ridership-portal/), Metrorail Ridership Summary.
+
+- Stations: Ashburn, Loudoun Gateway, Dulles Airport, Innovation Center, Herndon, Reston Town Center, Wiehle-Reston East, Spring Hill, Greensboro, Tysons, McLean
+- Dates: December 2022 to November 2026
+- Filters: Holiday = No, July 4th Special service excluded
+- Entries include tapped and non-tapped riders
+
+### Limitations
+
+- Non-tapped entries were not recorded in December 2022, so part of the early growth reflects a change in counting.
+- Holidays are excluded.
+- The model does not account for events such as severe weather or government shutdowns.
+
+## How to run
+
+1. On the dashboard, open **Avg Daily Entries by Month** and apply the filters above.
+2. Choose **Download > Data > Full Data**. Include Date, Station Name, DAY_TYPE and Entries, then download.
+3. Save the file in this folder as `Boardings_by_Month_Full_Data_data.csv`.
+4. Run:
+
+```
+python -m pip install pandas plotly scikit-learn nbformat jupyter
+python clean.py
+```
+
+5. Open `analysis.ipynb` and click **Run All**.
+
+The raw CSV is not included because of its size.
+
+## Tools
+
+Python, Pandas, Plotly, scikit-learn, Jupyter
