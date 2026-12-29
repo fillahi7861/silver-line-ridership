@@ -2,7 +2,7 @@
 
 How has ridership at the Silver Line stations in Loudoun and Fairfax changed since the November 2022 extension, and can a machine learning model predict it better than a simple seasonal guess?
 
-![Average weekday entries by station](images/average_weekday_entries_by_station.png)
+![Average weekday entries by station](average_weekday_entries_by_station.png)
 
 ## Key findings
 
