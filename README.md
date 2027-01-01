@@ -5,7 +5,7 @@ How has ridership at the Silver Line stations in Loudoun and Fairfax changed sin
 ![Average weekday entries by station](average_weekday_entries_by_station.png)
 
 ## Key findings
-
+*Growth is the percentage change from each station's own starting point. Loudoun Gateway has the fewest riders, so a smaller increase in riders (about 220 a day) is a large percentage gain.*
 - From June 2023 to June 2026, average weekday entries grew at 10 of 11 stations.
 - Loudoun Gateway grew fastest (162%, from a small base), followed by Ashburn (149%).
 - McLean was the exception, down 10%.
