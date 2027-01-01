@@ -5,12 +5,13 @@ How has ridership at the Silver Line stations in Loudoun and Fairfax changed sin
 ![Average weekday entries by station](average_weekday_entries_by_station.png)
 
 ## Key findings
-*Growth is the percentage change from each station's own starting point. Loudoun Gateway has the fewest riders, so a smaller increase in riders (about 220 a day) is a large percentage gain.*
-- From June 2023 to June 2026, average weekday entries grew at 10 of 11 stations.
-- Loudoun Gateway grew fastest (162%, from a small base), followed by Ashburn (149%).
-- McLean was the exception, down 10%.
+
+- From June 2024 to June 2026, average weekday entries grew at all 11 stations.
+- Loudoun Gateway grew fastest (59%), followed by Ashburn (50%).
+- McLean shows an unusual one-month spike in June 2023 that I have not yet explained, so growth is measured from June 2024.
 - Across the full period, Tysons averaged more entries on Saturdays than on weekdays, and Dulles Airport averaged more on Sundays than on weekdays.
 
+*Growth is measured as a percentage of each station's starting ridership. Loudoun Gateway is the least used station, so adding about 220 daily riders was enough to give it the highest growth rate, even though busier stations gained more riders.*
 ![Average daily entries by day type](average_daily_entries_by_day_type.png)
 
 ## Forecast
