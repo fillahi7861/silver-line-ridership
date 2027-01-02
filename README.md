@@ -33,6 +33,13 @@ The model cut average error by about 45%. This is a small test (six months), and
 
 ![Estimated average weekday entries for 2027](forecast_2027.png)
 
+## Conclusion
+
+**How has ridership changed?** Ridership has generally grown since the extension opened. From June 2024 to June 2026, average weekday entries rose at all 11 stations, with gains ranging from about 17% at Dulles Airport and Spring Hill to 59% at Loudoun Gateway. Tysons ended the period as one of the busiest stations, while Loudoun Gateway remained the least used.
+
+**Can machine learning beat a simple seasonal guess?** In this test, yes. Linear regression had an average error of 104 entries per weekday, compared with 188 for using the same month last year. That is about 45% lower, though it was tested on only six months.
+
+
 ## Data
 
 Source: [WMATA Ridership Data Portal](https://www.wmata.com/initiatives/ridership-portal/), Metrorail Ridership Summary.
