@@ -56,6 +56,11 @@ python clean.py
 
 The raw CSV is not included because of its size.
 
+## Azure
+I also ran the analysis and forecast in Azure Machine Learning.
+
+![Notebook running in Azure Machine Learning](azure_run.png)
+
 ## Tools
 
 Python, Pandas, Plotly, scikit-learn, Jupyter
