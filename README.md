@@ -15,8 +15,6 @@ How has ridership at the Silver Line stations in Loudoun and Fairfax changed sin
 ![Average daily entries by day type](average_daily_entries_by_day_type.png)
 
 ## Forecast
-The notebook also estimates January to November 2027. These estimates are untested, and are likely too high for some smaller stations such as Loudoun Gateway.
-
 A linear regression model predicts each station's average weekday entries using the same month last year, a time trend, the month and the station. It was trained on data through May 2026 and tested on June to November 2026.
 
 | Method | Mean absolute error (entries per weekday) |
@@ -25,6 +23,12 @@ A linear regression model predicts each station's average weekday entries using 
 | Linear regression | 104 |
 
 The model cut average error by about 45%. This is a small test (six months), and each prediction uses the actual figure from 12 months earlier.
+
+### 2027 estimate
+
+The notebook also estimates January to November 2027. These estimates are untested, and are likely too high for some smaller stations such as Loudoun Gateway.
+
+![Estimated average weekday entries for 2027](forecast_2027.png)
 
 ## Data
 
