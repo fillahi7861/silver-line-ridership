@@ -24,10 +24,14 @@ A linear regression model predicts each station's average weekday entries using 
 
 The model cut average error by about 45%. This is a small test (six months), and each prediction uses the actual figure from 12 months earlier.
 
-### 2027 estimate
+### 2027 observations
 
-The notebook also estimates January to November 2027. These estimates are untested, and are likely too high for some smaller stations such as Loudoun Gateway.
+- The model expects every station to be lowest in January and to peak around June.
+- Tysons stays the busiest station, reaching about 3,400 weekday entries in June.
+- Loudoun Gateway remains the least used, ranging from about 440 to 890.
+- These estimates are untested, and are likely too high for some smaller stations such as Loudoun Gateway.
 
+![Estimated average weekday entries for 2027](forecast_2027.png)
 ![Estimated average weekday entries for 2027](forecast_2027.png)
 
 ## Data
