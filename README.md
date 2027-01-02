@@ -4,7 +4,7 @@ How has ridership at the Silver Line stations in Loudoun and Fairfax changed sin
 
 ![Average weekday entries by station](average_weekday_entries_by_station.png)
 
-## Key findings
+## Key Findings
 
 - From June 2024 to June 2026, average weekday entries grew at all 11 stations.
 - Loudoun Gateway grew fastest (59%), followed by Ashburn (50%).
@@ -24,7 +24,7 @@ A linear regression model predicts each station's average weekday entries using 
 
 The model cut average error by about 45%. This is a small test (six months), and each prediction uses the actual figure from 12 months earlier.
 
-### 2027 observations
+### 2027 Observations
 
 - The model expects every station to be lowest in January and to peak around June.
 - Tysons stays the busiest station, reaching about 3,400 weekday entries in June.
