@@ -32,7 +32,6 @@ The model cut average error by about 45%. This is a small test (six months), and
 - These estimates are untested, and are likely too high for some smaller stations such as Loudoun Gateway.
 
 ![Estimated average weekday entries for 2027](forecast_2027.png)
-![Estimated average weekday entries for 2027](forecast_2027.png)
 
 ## Data
 
